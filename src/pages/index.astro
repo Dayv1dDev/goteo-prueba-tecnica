@@ -2,33 +2,12 @@
 import Layout from '../layouts/Layout.astro';
 
 import BentoSection from '../components/sections/BentoSection.svelte';
+import ExampleSection from '../components/sections/ExampleSection.svelte';
 import HeaderSection from '../components/sections/HeaderSection.svelte';
 ---
 
 <Layout>
 	<HeaderSection />
-	<BentoSection />
-	<section>
-		<h3>Tu apoyo financia iniciativas como:</h3>
-		<div>
-			<article>
-				<img src="" alt="">
-				<h4></h4>
-				<h4></h4>
-				<p></p>
-			</article>
-			<article>
-				<img src="" alt="">
-				<h4></h4>
-				<h4></h4>
-				<p></p>
-			</article>
-			<article>
-				<img src="" alt="">
-				<h4></h4>
-				<h4></h4>
-				<p></p>
-			</article>
-		</div>
-	</section>
+	<BentoSection client:load />
+	<ExampleSection />
 </Layout>
