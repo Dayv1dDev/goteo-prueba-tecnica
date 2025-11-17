@@ -7,8 +7,12 @@
 		<meta name="generator" content={Astro.generator} />
 		<title>Goteo - Prueba técnica</title>
 	</head>
-	<body class="min-h-screen flex flex-col mx-10">
-		<slot />
+	<body class="">
+		<!-- Nav -->
+		<main class="min-h-screen flex flex-col mx-10 gap-6">
+			<slot />
+		</main>
+		<!-- Footer -->
 	</body>
 </html>
 
@@ -17,13 +21,16 @@
 	@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
 
 	@theme {
-		--color-content-text: #575757;
+		--color-primary: #59E9D3;
 		--color-secondary: #462949;
+		--color-content-text: #575757;
+		--color-whitebackground: #FBFBFB;
+		--color-greyborder: #F3F3EF;
 	}
 
 	body {
 		margin: 0;
 		font-family: "Karla", sans-serif;
-		background-color: #FBFBFB;
+		background-color: var(--color-whitebackground);
 	}
 </style>
